@@ -1,7 +1,7 @@
 <!-- (ctime 1228696992 cuser nil mtime 1230361031 muser nil) -->
 [[R6RS]] [[文字列]] [[Web]]
 
-[[$$r6rs string->utf8]] で文字列を一旦 UTF-8 バイト列に変換したうえで処理を行えばよい。
+[string->utf8](http://www.r6rs.org/final/html/r6rs-lib/r6rs-lib-Z-H-3.html#node_idx_184) で文字列を一旦 UTF-8 バイト列に変換したうえで処理を行えばよい。
 
 
 ```scheme

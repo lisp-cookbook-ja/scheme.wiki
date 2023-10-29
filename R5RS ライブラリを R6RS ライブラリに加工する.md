@@ -14,7 +14,7 @@ R5RS ライブラリを R6RS ライブラリとして利用する場合、多く
   )
 ```
 
-のように適切な [[$$r6rs library]] / [[$$r6rs import]] / [[$$r6rs export]] を指定してやればよい。
+のように適切な [library](http://www.r6rs.org/final/html/r6rs/r6rs-Z-H-10.html#node_idx_266) / [import](http://www.r6rs.org/final/html/r6rs/r6rs-Z-H-10.html#node_idx_268) / [export](http://www.r6rs.org/final/html/r6rs/r6rs-Z-H-10.html#node_idx_270) を指定してやればよい。
 
 何らかの理由でもとのソースコードには手をつけず外部の別ファイルとして置いておきたい場合には
 

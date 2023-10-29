@@ -5,7 +5,7 @@
 
 しかし、多くの処理系では性能のために、小さな整数はヒープではなくタグ付きワードの中に直接置かれる。ヒープに置かれる多倍長整数bignumに対して小さな整数をfixnumと呼ぶ。通常、fixnumはCPUのワード長からタグのための数ビット(1〜3bitであることが多い)を引いたビット数を使う。
 
-R6RSではこのfixnumのビット数を得ることができる : [[$$r6rs fixnum-width]]
+R6RSではこのfixnumのビット数を得ることができる : [fixnum-width](http://www.r6rs.org/final/html/r6rs-lib/r6rs-lib-Z-H-12.html#node_idx_858)
 
 ```scheme
 (import (rnrs))

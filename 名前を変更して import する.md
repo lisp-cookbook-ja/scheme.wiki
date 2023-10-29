@@ -1,7 +1,7 @@
 <!-- (ctime 1227883697 cuser nil mtime 1228348785 muser nil) -->
 [[ライブラリ]] [[R6RS]]
 
-名前を変更して [[$$r6rs import]] するには rename 節を使う。
+名前を変更して [import](http://www.r6rs.org/final/html/r6rs/r6rs-Z-H-10.html#node_idx_268) するには rename 節を使う。
 
 
 ```scheme
